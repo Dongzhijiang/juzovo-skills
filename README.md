@@ -15,7 +15,7 @@
 ### 2. 安装本仓库
 
 ```bash
-git clone <本仓库地址> ~/skills/juzovo-skills
+git clone https://github.com/Dongzhijiang/juzovo-skills.git ~/skills/juzovo-skills
 # 或下载 ZIP 后解压到任意目录
 ```
 
@@ -42,7 +42,7 @@ ln -sfn ~/skills/juzovo-skills/juzovo-detect-image ~/.cursor/skills/juzovo-detec
 若已安装 [GitHub CLI](https://cli.github.com/) ≥ 2.90 且仓库已公开到 GitHub，也可用：
 
 ```bash
-gh skill install <owner>/<repo> --scope user --agent cursor
+gh skill install Dongzhijiang/juzovo-skills --scope user --agent cursor
 # 其他 Agent 把 --agent 换成 claude-code / github-copilot 等
 ```
 
