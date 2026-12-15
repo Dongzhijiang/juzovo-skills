@@ -2,7 +2,7 @@
 name: juzovo-setup
 description: >-
   配置句舟（Juzovo）API Key、做连接自检与首次检测指引。
-  Use when the user mentions 句舟、Juzovo、接入、API Key、密钥、自检、安装 Skill、连接失败或第一次做违禁词检测。
+  Use when the user mentions 句舟接入、句舟配置、juzovo接入、juzovo配置、juzovo自检、接入、API Key、密钥、安装 Skill、连接失败，或第一次配置违禁词检测。
 license: MIT
 compatibility: Requires Python 3.7+ and network access to Juzovo API (JUZOVO_API_BASE).
 metadata:

@@ -1,8 +1,8 @@
 ---
 name: juzovo-detect-text
 description: >-
-  调用句舟开放接口检测文案违禁词/敏感词，返回命中结果与任务编号。
-  Use when the user asks to 检测违禁词、敏感词、广告法、美妆词、文案合规、句舟检测、Juzovo check，或要审查营销文案。
+  句舟/Juzovo 文案违禁词检测。短唤醒词：句舟、juzovo、juzovo工具、juzovo检测。
+  Use when the user says 句舟、juzovo、juzovo工具、juzovo检测、句舟检测，或要求检测违禁词、敏感词、广告法、美妆词、文案合规、审查营销文案。
 license: MIT
 compatibility: Requires Python 3.7+ and network access to Juzovo API (JUZOVO_API_BASE).
 metadata:
@@ -15,7 +15,8 @@ metadata:
 
 ## 何时使用
 
-用户要检查文案是否含违禁词、敏感词、美妆禁用表述等。使用平台 API Key 调用开放接口，不要假装本地词典检测。
+用户说 **句舟 / juzovo / juzovo工具 / juzovo检测**，或要检查文案违禁词、敏感词、美妆禁用表述等时使用。
+使用平台 API Key 调用开放接口，不要假装本地词典检测。向用户说明结果时用「句舟」或「juzovo」，不要强调内部目录名 `juzovo-detect-text`。
 
 ## 前置
 

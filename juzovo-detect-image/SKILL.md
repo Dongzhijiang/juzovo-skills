@@ -1,8 +1,8 @@
 ---
 name: juzovo-detect-image
 description: >-
-  调用句舟开放接口对图片 URL 做 OCR 违禁词检测。
-  Use when the user asks to 检测图片文案、OCR 违禁词、图片合规、海报/详情图敏感词，或提供图片 URL 要做句舟检测。
+  句舟/Juzovo 图片 OCR 违禁词检测。短唤醒词：句舟图片、juzovo图片、juzovo图检。
+  Use when the user says 句舟图片、juzovo图片、juzovo图检，或要求检测图片文案、OCR 违禁词、图片合规、海报/详情图敏感词，或提供图片 URL 做句舟检测。
 license: MIT
 compatibility: Requires Python 3.7+ and network access to Juzovo API (JUZOVO_API_BASE).
 metadata:
